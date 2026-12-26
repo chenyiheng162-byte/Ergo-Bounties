@@ -1,0 +1,17 @@
+{
+  "contributor": "chenyiheng162-byte",
+  "wallet_address": "9esyGPbrZwUHgugFbZVbmdgQP2GHQZYVA2xD3NvnnGqVvoSdYw7",
+  "contact_method": "GitHub: chenyiheng162-byte",
+  "work_link": "https://github.com/ergoplatform/ergodocs/pull/844",
+  "work_title": "Lock a payment behind a secret, with a refund deadline",
+  "bounty_id": "program-edu-ergodocs-844",
+  "original_issue_link": "https://github.com/ergoplatform/grow-ergo/issues/15",
+  "payment_currency": "ERG",
+  "bounty_value": 1,
+  "status": "awaiting-review",
+  "submission_date": "2026-12-26",
+  "description": "Educational Reward Program. Developer tutorial merged into ErgoDocs: the recipient claims ERG by revealing a secret, and the sender takes it back after a deadline. The secret is passed as a context variable with Fleet SDK. It comes with eight MockChain test cases (both paths, a copied, wrong or missing secret, the secret length and the deadline boundary) and a table of small changes to the contract that each make a named test fail. Tested on MockChain only: not on testnet or mainnet, and the contract is not audited. Written with AI assistance. bounty_value 1 is a validator placeholder (0 is rejected), not a requested amount or a cap; please set the award, if any, on merit.",
+  "review_notes": "",
+  "payment_tx_id": "",
+  "payment_date": ""
+}
